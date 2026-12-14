@@ -46,7 +46,7 @@ header,
 }
 
 .dashboard-img {
-	width: 700px;
+	max-width: 650px;
 	/*TO DO: Fix here for smaller screens*/
 	margin-left: 100px;
 }

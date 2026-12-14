@@ -47,3 +47,7 @@ export const aboutText: JSX.Element = (
 		</p>
 	</>
 );
+
+export const inputText: JSX.Element = (<div className="mb-2">
+	Enter the link to the clothing item you want to analyze
+</div>);
