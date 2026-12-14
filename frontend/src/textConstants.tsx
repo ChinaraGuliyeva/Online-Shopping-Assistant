@@ -42,9 +42,7 @@ export const aboutText: JSX.Element = (
 		<p>
 			I am inspired by the polymaths of the past, like Leonardo da Vinci, who
 			seamlessly combined a mastery of engineering with profound artistic skill.
-			I strive to be a versatile specialist—not just focusing on one niche while
-			ignoring the rest, but harmoniously developing in all areas that resonate
-			with me. To me, this synergy is what sparks creative imagination, drive,
+			I strive to be a versatile specialist. To me, synergy is what sparks creative imagination, drive,
 			and a genuine passion for life and invention.
 		</p>
 	</>
