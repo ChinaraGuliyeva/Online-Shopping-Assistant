@@ -10,11 +10,11 @@ export const Dashboard = () => {
 	return (
 		<>
 			<div className="d-flex">
-				<div className="col-md-6 description">
+				<div className="description">
 					<h1 className="mb-3 main-heading">{dashBoardHeading}</h1>
 					{dashBoardText}
 				</div>
-				<div className="col-md-6 mt-4">
+				<div className="mt-4">
 					<img
 						className="dashboard-img"
 						src={girl}
