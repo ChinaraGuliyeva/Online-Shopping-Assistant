@@ -9,7 +9,7 @@ export const Dashboard = () => {
 
 	return (
 		<>
-			<div className="d-flex">
+			<div className="d-flex justify-content-between">
 				<div className="description">
 					<h1 className="mb-3 main-heading">{dashBoardHeading}</h1>
 					{dashBoardText}
@@ -22,7 +22,7 @@ export const Dashboard = () => {
 					/>
 				</div>
 			</div>
-			<hr/>
+			<hr />
 			<UrlInput onSubmit={handleSubmit} />
 		</>
 	);
