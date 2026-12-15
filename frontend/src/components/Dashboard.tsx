@@ -22,7 +22,7 @@ export const Dashboard = () => {
 					/>
 				</div>
 			</div>
-			<hr />
+			<hr className="mt-5" />
 			<UrlInput onSubmit={handleSubmit} />
 		</>
 	);

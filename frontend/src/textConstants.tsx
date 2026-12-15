@@ -10,6 +10,10 @@ export const dashBoardText: JSX.Element = (
 		</p>
 
 		<p>
+			Upload a link to the item you’d like to buy, and you’ll receive recommendations on what to pair it with and how to style it.
+		</p>
+
+		<p>
 			<a href="https://github.com/ChinaraGuliyeva/Online-Shopping-Assistant">
 				Project Repository{" "}
 			</a>
